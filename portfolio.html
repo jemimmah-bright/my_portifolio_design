@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Jemimmah's Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="fixed-header">
+        <nav class="container nav-bar">
+            <a href="#home" class="logo">
+                <img src="./imagesz/personal_logo.PNG" alt="Bright Jemimmah's personal logo">
+            </a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container main-content">
+        <section id="home" class="home-section">
+            <div class="intro-content">
+                <div class="intro-text">
+                    <h1 class="typing-container">
+                        <b><span id="typing-text-h1" style="font-family: Georgia, 'Times New Roman', Times, serif;"></span><span class="cursor">|</span></b>
+                    </h1>
+                    <p class="typing-description">I design professional UIs and UX</p>
+                    
+                    <p class="about-text">A passionate and driven Computer Science student with a knack for building dynamic and responsive web applications. I specialize in front-end development, creating intuitive and visually appealing user interfaces. I'm always eager to learn and take on new challenges.</p>
+                </div>
+                <div class="profile-pic">
+                    <img src="./imagesz/mine.jpg" alt="Bright Jemimmah">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>Hello! I am a final year Computer Science student at WITI, with a strong passion for web development and creating innovative digital solutions. My journey into tech began with a curiosity for how websites work, which quickly evolved into a dedication to building projects that are not only functional but also a joy to use. I love the process of turning ideas into reality, from the first line of code to the final deployment. Outside of coding, I enjoy staying updated on the latest tech trends and exploring new design principles.</p>
+            </div>
+        </section>
+        
+        <section id="services" class="services-section">
+            <h2>My Services</h2>
+            <div class="services-grid">
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <h2>My Skills</h2>
+            <div class="skills-grid">
+            </div>
+        </section>
+        
+        <section id="projects" class="projects-section">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+            </div>
+        </section>
+        
+        <section id="contact" class="contact-section">
+            <h2>Let's Connect</h2>
+            <p>Feel free to reach out to me for collaborations, questions, or just to say hi!</p>
+            <div class="contact-form-container">
+                <input type="text" id="contact-name" placeholder="Your Name">
+                <input type="email" id="contact-email" placeholder="Your Email">
+                <textarea id="contact-message" rows="5" placeholder="Your Message"></textarea>
+                <p id="form-error" class="error-message"></p>
+                <button id="send-message-btn">Send Message</button>
+            </div>
+            <div class="social-links">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Bright Jemimmah. All rights reserved.</p>
+    </footer>
+
+    <div id="media-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="media-container">
+                <div id="modal-media-display" class="media-display">
+                </div>
+                <div class="media-navigation">
+                    <button id="prev-media-btn" class="nav-btn">&lt; Prev</button>
+                    <span id="media-counter">1 / 1</span>
+                    <button id="next-media-btn" class="nav-btn">Next &gt;</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <a href="https://wa.me/256700737997" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="./style.js"></script>
+</body>
+</html>
